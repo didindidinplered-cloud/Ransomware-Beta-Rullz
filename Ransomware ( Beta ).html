@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>🔒 YOU HAVE BEEN HACKED BY RULZZ OFFICIAL</title>
+    <style>
+        /* RESET TOTAL DENGAN EKSTREM */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            user-select: none !important;
+            -webkit-user-select: none !important;
+            -moz-user-select: none !important;
+            -ms-user-select: none !important;
+            pointer-events: none !important;
+            cursor: none !important;
+            -webkit-tap-highlight-color: transparent !important;
+            -webkit-touch-callout: none !important;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden !important;
+            position: fixed !important;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            margin: 0;
+            padding: 0;
+            background: black;
+            font-family: 'Arial Black', 'Impact', 'Courier New', monospace;
+        }
+
+        /* OVERRIDE SEMUA PSEUDO-ELEMEN */
+        ::before, ::after {
+            display: none !important;
+        }
+
+        /* LAYER LOCKER UTAMA DENGAN WAJAH SERAM */
+        .locker {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 9999999999;
+            background: #000000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        /* BACKGROUND BERGERAK SERAM */
+        .scary-bg {
+            position: absolute;
+            top: -10%;
+            left: -10%;
+            width: 120%;
+            height: 120%;
+            background: repeating-linear-gradient(
+                45deg,
+                #ff0000,
+                #ff0000 20px,
+                #000000 20px,
+                #000000 40px,
+                #8b0000 40px,
+                #8b0000 60px,
+                #000000 60px,
+                #000000 80px
+            );
+            animation: moveBg 0.5s linear infinite;
+            z-index: 1;
+            opacity: 0.7;
+        }
+
+        @keyframes moveBg {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            100% { transform: translate(50px, 50px) rotate(45deg); }
+        }
+
+        /* LAPISAN WAJAH HACKER SERAM (ASCII ART YANG DIGEDEIN) */
+        .hacker-face {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            font-size: clamp(8px, 2vw, 16px);
+            white-space: pre;
+            text-align: center;
+            line-height: 1.2;
+            text-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00;
+            z-index: 2;
+            opacity: 0.9;
+            animation: faceGlitch 0.2s infinite;
+            width: 100%;
+            pointer-events: none;
+            background: rgba(0,0,0,0.5);
+            padding: 20px 0;
+        }
+
+        @keyframes faceGlitch {
+            0% { transform: translate(-50%, -50%) skew(0deg); opacity: 0.9; }
+            10% { transform: translate(-48%, -52%) skew(5deg); opacity: 1; color: #ff0000; }
+            20% { transform: translate(-52%, -48%) skew(-5deg); opacity: 0.8; color: #00ff00; }
+            30% { transform: translate(-50%, -50%) skew(0deg); opacity: 0.9; color: #0000ff; }
+            40% { transform: translate(-51%, -51%) skew(10deg); opacity: 1; color: #ff00ff; }
+            50% { transform: translate(-49%, -49%) skew(-10deg); opacity: 0.8; color: #ffff00; }
+            60% { transform: translate(-50%, -50%) skew(0deg); opacity: 0.9; color: #00ffff; }
+            70% { transform: translate(-53%, -47%) skew(15deg); opacity: 1; color: #ff0000; }
+            80% { transform: translate(-47%, -53%) skew(-15deg); opacity: 0.8; color: #00ff00; }
+            90% { transform: translate(-50%, -50%) skew(0deg); opacity: 0.9; color: #0000ff; }
+            100% { transform: translate(-50%, -50%) skew(0deg); opacity: 0.9; color: #00ff00; }
+        }
+
+        /* ASCII ART WAJAH HACKER SERAM (MUKA SETAN BERMATA MERAH) */
+        .ascii-face {
+            font-size: clamp(10px, 2.5vw, 20px);
+            color: #ff0000;
+            text-shadow: 0 0 30px #ff0000;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+
+        /* KOTAK PESAN UTAMA (DI DEPAN) */
+        .message-box {
+            position: relative;
+            z-index: 10;
+            background: rgba(0, 0, 0, 0.95);
+            padding: 40px 30px;
+            border: 8px solid #ff0000;
+            border-radius: 0px;
+            box-shadow: 0 0 100px #ff0000, 0 0 200px #ff0000, inset 0 0 50px #ff0000;
+            text-align: center;
+            max-width: 95%;
+            animation: boxPulse 0.3s infinite alternate;
+            pointer-events: none;
+            backdrop-filter: blur(10px);
+        }
+
+        @keyframes boxPulse {
+            from { box-shadow: 0 0 100px #ff0000, 0 0 200px #ff0000, inset 0 0 50px #ff0000; }
+            to { box-shadow: 0 0 150px #ff0000, 0 0 250px #ff0000, inset 0 0 80px #ff0000; }
+        }
+
+        /* TEKS UTAMA MERAH BESAR */
+        .main-text {
+            font-size: clamp(50px, 15vw, 140px);
+            font-weight: 900;
+            color: #ff0000;
+            text-shadow: 
+                5px 5px 0 #000000,
+                -5px -5px 0 #000000,
+                5px -5px 0 #000000,
+                -5px 5px 0 #000000,
+                0 0 50px #ff0000,
+                0 0 100px #ff0000;
+            margin-bottom: 20px;
+            letter-spacing: 8px;
+            animation: textShake 0.1s infinite;
+            white-space: nowrap;
+            text-transform: uppercase;
+            -webkit-text-stroke: 2px black;
+        }
+
+        @keyframes textShake {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            20% { transform: translate(8px, 8px) rotate(3deg); }
+            40% { transform: translate(-8px, -8px) rotate(-3deg); }
+            60% { transform: translate(8px, -8px) rotate(3deg); }
+            80% { transform: translate(-8px, 8px) rotate(-3deg); }
+            100% { transform: translate(0, 0) rotate(0deg); }
+        }
+
+        /* TEKS KEDUA */
+        .sub-text {
+            font-size: clamp(30px, 8vw, 70px);
+            color: #ffffff;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            animation: blink 0.2s infinite;
+            text-shadow: 0 0 20px #ff0000;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; text-shadow: 0 0 20px #ff0000; }
+            50% { opacity: 0.3; text-shadow: 0 0 50px #ff0000; }
+        }
+
+        /* TEKS PERINGATAN */
+        .warning-text {
+            font-size: clamp(20px, 5vw, 40px);
+            color: #ffff00;
+            margin-bottom: 20px;
+            font-weight: bold;
+            animation: warningFlash 0.3s infinite;
+        }
+
+        @keyframes warningFlash {
+            0% { color: #ffff00; text-shadow: 0 0 20px #ff0000; }
+            50% { color: #ff0000; text-shadow: 0 0 30px #ffff00; }
+            100% { color: #ffff00; text-shadow: 0 0 20px #ff0000; }
+        }
+
+        /* INSTRUKSI */
+        .instruction {
+            font-size: 18px;
+            color: #888888;
+            margin-top: 30px;
+            border-top: 3px solid #ff0000;
+            border-bottom: 3px solid #ff0000;
+            padding: 15px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* COUNTER */
+        .counter {
+            font-size: 28px;
+            color: #ff0000;
+            margin-top: 20px;
+            font-weight: bold;
+            font-family: 'Courier New', monospace;
+            background: #000000;
+            padding: 10px;
+            border: 2px solid #ff0000;
+        }
+
+        /* EFEK DARAH JIJIK */
+        .blood-effect {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 30%;
+            background: linear-gradient(to top, #8b0000, transparent);
+            z-index: 5;
+            opacity: 0.6;
+            animation: bloodDrip 2s infinite;
+        }
+
+        @keyframes bloodDrip {
+            0% { height: 30%; opacity: 0.6; }
+            50% { height: 35%; opacity: 0.8; }
+            100% { height: 30%; opacity: 0.6; }
+        }
+
+        /* EFEK GLITCH DI SELURUH LAYAR */
+        .glitch-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(
+                0deg,
+                rgba(255,0,0,0.2),
+                rgba(255,0,0,0.2) 2px,
+                rgba(0,255,0,0.2) 2px,
+                rgba(0,255,0,0.2) 4px
+            );
+            z-index: 100;
+            pointer-events: none;
+            mix-blend-mode: overlay;
+            animation: glitchMove 0.1s infinite;
+        }
+
+        @keyframes glitchMove {
+            0% { background-position: 0 0; }
+            100% { background-position: 100px 100px; }
+        }
+
+        /* TOMBOL PALSU YANG GAK BISA DIPENCET */
+        .fake-button {
+            width: 200px;
+            height: 60px;
+            background: #333333;
+            margin: 20px auto 0;
+            border: 3px solid #ff0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            font-weight: bold;
+            text-transform: uppercase;
+            animation: buttonFake 1s infinite;
+        }
+
+        @keyframes buttonFake {
+            0% { background: #333333; }
+            50% { background: #ff0000; color: #ffffff; }
+            100% { background: #333333; }
+        }
+
+        /* MATA SETAN BERGERAK */
+        .eyes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .eye {
+            width: 50px;
+            height: 70px;
+            background: #ffffff;
+            border-radius: 50%;
+            position: relative;
+            animation: eyeMove 0.5s infinite;
+        }
+
+        .pupil {
+            width: 25px;
+            height: 35px;
+            background: #ff0000;
+            border-radius: 50%;
+            position: absolute;
+            top: 20%;
+            left: 25%;
+            animation: pupilMove 0.3s infinite;
+        }
+
+        @keyframes eyeMove {
+            0% { transform: scaleY(1); }
+            50% { transform: scaleY(0.1); }
+            100% { transform: scaleY(1); }
+        }
+
+        @keyframes pupilMove {
+            0% { left: 25%; }
+            50% { left: 50%; }
+            100% { left: 25%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="locker" id="locker">
+        <!-- Background bergerak -->
+        <div class="scary-bg"></div>
+        
+        <!-- Wajah hacker ASCII art yang diperbesar -->
+        <div class="hacker-face">
+            <pre class="ascii-face">
+                ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣤⣤⣴⣶⣶⣶⣶⣶⣶⣤⣤⣄⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣠⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣦⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⡀⠀⠀⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡄⠀⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⠀⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆⠀⠀⠀⠀⠀
+                ⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠀⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀
+                ⠀⠀⠀⠀⠘⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠃⠀⠀⠀
+            </pre>
+            <div class="eyes">
+                <div class="eye"><div class="pupil"></div></div>
+                <div class="eye"><div class="pupil"></div></div>
+            </div>
+        </div>
+
+        <!-- Efek darah -->
+        <div class="blood-effect"></div>
+        
+        <!-- Glitch overlay -->
+        <div class="glitch-overlay"></div>
+
+        <!-- Kotak pesan utama -->
+        <div class="message-box">
+            <div class="main-text">LOCKED BY</div>
+            <div class="main-text" style="font-size: clamp(70px, 20vw, 180px); -webkit-text-stroke: 3px black;">RULZZ OFFICIAL</div>
+            
+            <div class="warning-text">⚠️ SYSTEM TELAH DIHACK ⚠️</div>
+            
+            <div class="sub-text">SEMUA DATA ANDA TERENKRIPSI</div>
+            <div class="sub-text" style="color: #ff0000;">TIDAK BISA DIACCESS</div>
+            
+            <div class="instruction">🔐 JANGAN COBA APA PUN 🔐</div>
+            <div class="instruction">📱 BACK BUTTON = MATI TOTAL</div>
+            <div class="instruction">💀 SATU-SATUNYA CARA = RESTART PAKSA 💀</div>
+            
+            <div class="counter" id="counter">WAKTU TERHITUNG: 00:00</div>
+            
+            <!-- Fake button yang gak bisa dipencet -->
+            <div class="fake-button">UNLOCK (TIDAK BERFUNGSI)</div>
+        </div>
+    </div>
+
+    <script>
+        // ==================== JAVASCRIPT ULTIMATE LOCKER ====================
+        
+        // 1. BLOCK TOTAL SEMUA INTERAKSI
+        (function() {
+            // Block semua event dengan capture phase
+            const events = [
+                'click', 'dblclick', 'mousedown', 'mouseup', 'mousemove',
+                'touchstart', 'touchend', 'touchmove', 'touchcancel',
+                'keydown', 'keyup', 'keypress', 'contextmenu', 'selectstart',
+                'dragstart', 'drag', 'dragend', 'drop', 'mousewheel',
+                'wheel', 'scroll', 'resize', 'load', 'beforeunload',
+                'unload', 'hashchange', 'popstate', 'pageshow', 'pagehide',
+                'focus', 'blur', 'focusin', 'focusout', 'input', 'change',
+                'submit', 'reset', 'cut', 'copy', 'paste', 'visibilitychange'
+            ];
+
+            events.forEach(eventType => {
+                window.addEventListener(eventType, (e) => {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    e.stopImmediatePropagation();
+                    return false;
+                }, { capture: true, passive: false });
+            });
+
+            // Block pointer events
+            window.addEventListener('pointerdown', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+            }, true);
+            
+            window.addEventListener('pointermove', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+            }, true);
+            
+            window.addEventListener('pointerup', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+            }, true);
+        })();
+
+        // 2. OVERRIDE SEMUA FUNGSI NAVIGASI
+        (function() {
+            // Block history back
+            history.pushState(null, null, location.href);
+            window.addEventListener('popstate', function(event) {
+                history.pushState(null, null, location.href);
+                // Tambah efek serem kalo nyoba back
+                document.body.style.backgroundColor = '#ff0000';
+                setTimeout(() => document.body.style.backgroundColor = '', 100);
+            });
+
+            // Block tombol back di Android (sebisa mungkin)
+            let lastBackPress = 0;
+            window.addEventListener('keydown', function(e) {
+                if (e.key === 'Back' || e.key === 'Escape' || e.keyCode === 27) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    // Flash merah sebagai hukuman
+                    document.querySelector('.message-box').style.borderColor = '#ffffff';
+                    document.querySelector('.message-box').style.backgroundColor = '#ff0000';
+                    setTimeout(() => {
+                        document.querySelector('.message-box').style.borderColor = '#ff0000';
+                        document.querySelector('.message-box').style.backgroundColor = '';
+                    }, 200);
+                    
+                    return false;
+                }
+            }, true);
+
+            // Block kombinasi tombol berbahaya
+            document.addEventListener('keydown', function(e) {
+                if (e.ctrlKey || e.metaKey || e.altKey) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    // Tampilin pesan serem
+                    alert = function(msg) { return false; };
+                    return false;
+                }
+            }, true);
+        })();
+
+        // 3. FORCE FULLSCREEN TERUS
+        function forceFullscreen() {
+            try {
+                if (document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen();
+                } else if (document.documentElement.webkitRequestFullscreen) {
+                    document.documentElement.webkitRequestFullscreen();
+                } else if (document.documentElement.msRequestFullscreen) {
+                    document.documentElement.msRequestFullscreen();
+                }
+            } catch(e) {}
+        }
+
+        setInterval(forceFullscreen, 100);
+
+        // 4. LOCK ORIENTATION (coba-coba)
+        try {
+            if (screen.orientation && screen.orientation.lock) {
+                screen.orientation.lock('portrait').catch(() => {});
+            }
+        } catch(e) {}
+
+        // 5. COUNTER DENGAN EFEK SEMAKIN LAMA SEMAKIN SERAM
+        let seconds = 0;
+        let counterElement = document.getElementById('counter');
+        
+        setInterval(() => {
+            seconds++;
+            let mins = Math.floor(seconds / 60);
+            let secs = seconds % 60;
+            counterElement.innerHTML = `WAKTU TERHITUNG: ${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+            
+            // Efek semakin serem seiring waktu
+            if (seconds > 30) {
+                document.querySelector('.message-box').style.animation = 'boxPulse 0.1s infinite alternate';
+                document.querySelector('.main-text').style.animation = 'textShake 0.05s infinite';
+            }
+            if (seconds > 60) {
+                document.querySelector('.hacker-face').style.animation = 'faceGlitch 0.05s infinite';
+                document.querySelector('.scary-bg').style.animation = 'moveBg 0.1s linear infinite';
+            }
+            if (seconds > 90) {
+                // Tambah layer merah
+                let redLayer = document.createElement('div');
+                redLayer.style.cssText = 'position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(255,0,0,0.2); z-index:999999
